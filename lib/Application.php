@@ -39,7 +39,7 @@ class Vilma_Application extends Horde_Registry_Application
      *
      * @var string
      */
-    public $version = '1.0.0-alpha3';
+    public $version = '1.0.0-alpha4';
 
     public $driver = null;
     public $curdomain = null;
